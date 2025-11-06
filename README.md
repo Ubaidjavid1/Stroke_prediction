@@ -15,6 +15,6 @@ Patch Extraction → WSIs → 255×255 patches for efficient training
 VGG16 Transfer Learning → Binary classification
 
 ## Results
-Metric	Value
-Accuracy	64%
+Metric	Value <br>
+Accuracy	64% <br>
 Best class performance	CE class (F1: 0.75)
